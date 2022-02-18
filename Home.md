@@ -3,7 +3,7 @@
 
 
 
-We are creating the entity class ManageTableDTO with parameters tableName, SKU, schemaName,attributes.
+* We are creating the entity class SolrSearchResponseDTO with parameters solrDocuments.
 
 
 ```
