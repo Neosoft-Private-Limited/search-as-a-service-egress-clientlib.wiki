@@ -24,7 +24,7 @@ public class SolrSearchResponseDTO {
 
 ```
 
-  @Autowired
+   @Autowired
     SolrSearchResult solrSearchResult;
 
     private void successMethod(String nameofCurrMethod, LoggersDTO loggersDTO) {
