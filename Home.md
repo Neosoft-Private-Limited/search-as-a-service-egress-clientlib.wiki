@@ -100,7 +100,7 @@ You can use the start parameter this way for paging. For example, if the rows pa
 You can use the rows parameter to paginate results from a query. The parameter specifies the maximum number of documents from the complete result set that Solr should return to the client at one time.
 
 The default value is 5. That is, by default, Solr returns 5 documents at a time in response to a query.
-<img width="442" alt="pf" src="">
+
 
 
 
