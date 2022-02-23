@@ -43,7 +43,7 @@ in above example title is our name and james is search term
 
 
 
-### searchTerm(*)
+**searchTerm(*)**
 
 The query (q parameter), as the name suggests, is the main query used for searching. 
 Example
