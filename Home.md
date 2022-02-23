@@ -23,7 +23,7 @@ public class SolrSearchResponseDTO {
 	}
 
 ```
-
+```
    @Autowired
     SolrSearchResult solrSearchResult;
 
@@ -64,7 +64,7 @@ public class SolrSearchResponseDTO {
     }
 }
 
-
+```
 **q paramerter**
 
 The query (q parameter), as the name suggests, is the main query used for searching. 
