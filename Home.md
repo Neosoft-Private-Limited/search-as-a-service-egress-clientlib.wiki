@@ -22,7 +22,7 @@ public class SolrSearchResponseDTO {
 	}
 
 ```
-### q paramerter
+** q paramerter **
 
 The query (q parameter), as the name suggests, is the main query used for searching. 
 Example
