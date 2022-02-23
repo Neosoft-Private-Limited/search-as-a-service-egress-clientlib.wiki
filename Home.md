@@ -1,4 +1,4 @@
-# search-as-a-service-egress
+# search-as-a-service-egress-clientlib
 
 * **Egress**  Refers to any access that involves an API client or resources within the service perimeter and resources outside a service perimeter. 
 
