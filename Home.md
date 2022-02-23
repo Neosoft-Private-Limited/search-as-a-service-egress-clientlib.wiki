@@ -58,14 +58,13 @@ jam*
 
 
 
-### startRecord(start)
+**startRecord(start)**
 Specifies an offset (by default, 0) into the responses at which Solr should begin displaying content.
 
 You can use the start parameter this way for paging. For example, if the rows parameter is set to 10, you could display three successive pages of results by setting start to 0, then re-issuing the same query and setting start to 10, then issuing the query again and setting start to 20.
 
 
-
-### pageSize(row)
+**pageSize(row)**
 
 You can use the rows parameter to paginate results from a query. The parameter specifies the maximum number of documents from the complete result set that Solr should return to the client at one time.
 
@@ -74,7 +73,7 @@ The default value is 5. That is, by default, Solr returns 5 documents at a time 
 
 
 
-### order(Sort)
+**order(Sort)**
 
 Sorts the response to a query in either ascending or descending order based on the response’s score or another specified characteristic.
 
