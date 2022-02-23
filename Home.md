@@ -9,6 +9,7 @@
 * We are creating the entity class SolrSearchResponseDTO with parameters solrDocuments.
 
 
+
 ```
 
 
