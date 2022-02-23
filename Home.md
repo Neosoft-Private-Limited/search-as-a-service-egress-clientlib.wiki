@@ -22,14 +22,15 @@ public class SolrSearchResponseDTO {
 	}
 
 ```
-** q paramerter **
+**q paramerter**
 
 The query (q parameter), as the name suggests, is the main query used for searching. 
 Example
 ```
  q = title:james
+
 ```
-### queryField(name)
+**queryField(name)**
 
 The name of the field. Field names should consist of alphanumeric or underscore characters only and not start with a digit. This is not currently strictly enforced, but other field names will not have first class support from all components and back compatibility is not guaranteed. Names with both leading and trailing underscores (e.g., _version_) are reserved. Every field must have a name.
 
