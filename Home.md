@@ -8,7 +8,7 @@
  outside it.
 * We are creating the entity class SolrSearchResponseDTO with parameters solrDocuments.
 
-* For getting a Record we are using the service layer, In the service layer, there is a GET method which is retrieving the data.
+
 
 ```
 
