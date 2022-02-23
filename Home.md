@@ -23,6 +23,10 @@ public class SolrSearchResponseDTO {
 	}
 
 ```
+
+* For getting a record we are using the service layer, In the service layer, there is a setUpSelectQueryAdvancedSearch method which is retrieving the record.
+
+
 ```
    @Autowired
     SolrSearchResult solrSearchResult;
@@ -40,7 +44,7 @@ public class SolrSearchResponseDTO {
     public ResponseEntity<SolrSearchResponseDTO> searchRecordsInGivenCollectionAdvanced(@PathVariable int clientId, @PathVariable String tableName,
             @RequestParam(defaultValue = "*") String queryField, @RequestParam(defaultValue = "*") String searchTerm, @RequestParam(defaultValue = "0") String startRecord,
             @RequestParam(defaultValue = "5") String pageSize, @RequestParam(defaultValue = "id") String orderBy, @RequestParam(defaultValue = "asc") String order) {
-        logger.debug("REST call for ADVANCED SEARCH search in the given collection");
+       
 
         String nameofCurrMethod = new Throwable().getStackTrace()[0].getMethodName();
 		String timestamp = LoggerUtils.utcTime().toString();
